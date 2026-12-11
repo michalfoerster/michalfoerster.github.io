@@ -11,13 +11,13 @@ description: "Opowieść o powstaniu Moldvaru, założonego przez czerńców - i
 ---
 
 ## Przedmowa
-Tytuł pierwotny księgi brzmiał zapewne *Moldvars Uvedruns*, "Księgi Moldvaru", jednakże ze względu na urwany tekst, został w późniejszych czasach przemianowany na `Moldvars Teiksna`, "O powstaniu Moldvaru". 
+Tytuł pierwotny księgi brzmiał zapewne *Moldvars Uvedruntis*, "Księgi Moldvaru", jednakże ze względu na urwany tekst, został w późniejszych czasach przemianowany na `Moldvars Teiksna`, "O powstaniu Moldvaru".
 
 Autorem księgi jest czerniec Tis, o którym poza imieniem nie wiadomo nic więcej. Najpewniej nie był mistrzem biblioteki, ani ważniejszym z jej domowników. Nie wiadomo też, której królewnie czy księżnej Lingvaru dedykował swoje dzieło. Być może był to jedynie zabieg literacki, choć z drugiej strony wzmianka o myszach zdaje się wskazywać na istnienie adresata.
 
 W tekście wzmiankowana jest wcześniejsza "Księga Moldvaru", napisana przez czerńca Narko - która wszakże zaginęła. Zapewne podczas pożaru Moldvaru, który spowodowany był przez Berglara.
 
-Niektórzy badacze przyjmują, iż Tis w swoim dziele starał się odtworzyc wcześniejszą "Księgę Moldvaru" na podstawie opowieści osób, które znały ją z lektury. Praca ta została jednak z jakichś powodów przerwana, dlatego też manuskrypt urywa się w połowie. Jaki był jednak tego powód do dzisiaj jest niewiadome.
+Niektórzy badacze przyjmują, iż Tis w swoim dziele starał się odtworzyć wcześniejszą "Księgę Moldvaru" na podstawie opowieści osób, które znały ją z lektury. Praca ta została jednak z jakichś powodów przerwana, dlatego też manuskrypt urywa się w połowie. Jaki był jednak tego powód do dzisiaj jest niewiadome.
 
 Księga przechowywana była w Vosdenie - najpewniej już w urwanej formie. Następnie trafiła do Andomiru, gdzie po upadku Lingvaru gromadzone były wszystkie pozostałości po dawnym królestwie.
 
@@ -28,7 +28,7 @@ Tobie, o pani, i na twoje życzenie, choć wstyd mi rzec, te skrawki ofiaruję. 
 To co brakujące, uzupełniłem, pytając najstarszych z domowników. Niewiele tego, a i moje umiejętności mniejsze są niż poprzedzających mnie. Racz proszę wybaczyć i przyjm ten niewielki dar niegodny Twej osoby.
 
 ## 1. Pustelnia Moldsa
-Było to w trzecim roku panowania Insuvesa Izarna. Był mąż imieniem Molds z drużyny króla. Poprosił on o zwolnienie ze służby i otrzymał je, jako że przez wiele lat dobrze służył królowi.
+Było to w trzecim roku panowania księcia z rodu Namarsów. Był w jego drużynie mąż imieniem Molds. Poprosił on o zwolnienie ze służby i otrzymał je, jako że przez wiele lat dobrze służył władcy.
 
 Zebrawszy swój dobytek, udał się w góry Turola, w poszukiwaniu miejsca na odpoczynek dla siebie. Minąwszy lewy dopływ Nirselu, dotarł do podgórza, które jak mu się zdało, wystarczająco oddalone było od siedzib ludzkich oraz wszelkich szlaków handlowych. Tu zbudował Molds chatę nad strumieniem, w której zamieszkał.
 
@@ -39,19 +39,19 @@ Pewnego razu ujrzeli wiłowie Moldsa, jak wybierał miód z barci i rzekli do ni
 Wnet rozeszła się wieść, że w chacie Moldsrun mieszka mąż, który jest przyjacielem wiłów. Zaczęli odwiedzać go ludzie, a on opowiadał im wszystko, czego się  dowiedział.
 
 ## 2. Powstanie biblioteki Moldvaru
-Gdy usłyszał o tym król Izarn, kazał przyprowadzić sobie Moldsa, by się dowiedzieć od niego mądrości, które tamten poznał. Ten jednak nie chciał przyjść.
+Gdy usłyszał o tym książę Namars, kazał przyprowadzić sobie Moldsa, by się dowiedzieć od niego mądrości, które tamten poznał. Ten jednak nie chciał przyjść.
 
-— Przybądź do mnie i wyjaw mi tajemnice wiłów — rzekł Izarn. — Bo niechętnie dzielą się nimi z ludźmi, a ja bardzo pragnę je poznać.
+— Przybądź do mnie i wyjaw mi tajemnice wiłów — rzekł Namars. — Bo niechętnie dzielą się nimi z ludźmi, a ja bardzo pragnę je poznać.
 
 Odparł mu przez posłów Molds:
 
 — Przyjdź ty i sam się dowiedz.
 
-Ludzie króla bardzo się na to oburzyli. Żądali, by Moldsowi ścięto głowę za tę obrazę. Lecz Izarn nie chciał na to przystać.
+Ludzie księcia bardzo się na to oburzyli. Żądali, by Moldsowi ścięto głowę za tę obrazę. Lecz Namars nie chciał na to przystać.
 
 — Tu jest coś więcej — rzekł — i nawet ja muszę pójść, jeżeli chcę posłuchać jego słów.
 
-Była jednak wojna z andomirskimi Insuvesami [^3]. Izarn zapomniał o Moldsie, a potem wiele jeszcze się wydarzyło. Dopiero córka Izarna, której Agint było na imię, udała się do Moldsrun [^4].
+Była jednak wojna z Evaritunem, co przybył zza morza [^3]. Namars zapomniał o Moldsie, a potem wiele jeszcze się wydarzyło. Dopiero córka Namarsa, której Agint było na imię, udała się do Moldsrun [^4].
 
 Wszelako Molds już nie żył, na miejscu zaś chaty usypano mu kopiec, tam gdzie zmarł. Opodal towarzysze Moldsa, których przez lata wielu się zebrało, pobudowali sobie domy, gdzie żyli na sposób jak on żył.
 
@@ -69,7 +69,7 @@ Narko kazał spisać księgi z podaniami wiłów. W tym, jak myślę, *Rugan ger
 Zmarł w osiemnastym roku swojego przewodzenia Moldvarowi. Pochowano go tam, gdzie i jego poprzednika. Dziś jest tam wirydarz, który każdy, kto chce, może zwiedzać.
 
 ## 4. Mistrz Goil
-Po śmierci Narka, długo nie wybierano nowego mistrza, jako że powszechnie uważano, iż nikt nie nadaje się na to miejsce. Gdy w końcu księżna Insuvesów zaczęła nalegać, aby czerńcy obrali sobie przewodnika w swojej pracy, kolejni odmawiali. Tak bardzo kochano poprzedniego mistrza.
+Po śmierci Narka, długo nie wybierano nowego mistrza, jako że powszechnie uważano, iż nikt nie nadaje się na to miejsce. Gdy w końcu księżna Namarsów zaczęła nalegać, aby czerńcy obrali sobie przewodnika w swojej pracy, kolejni odmawiali. Tak bardzo kochano poprzedniego mistrza.
 
 A był wśród nich Goil, najmłodszy spośród domowników, jeszcze dziecko. Ze względu na wiek nie dawano mu żadnych prac. Dbał tylko o polanę w Tōmgravie, aby nie zarosła. Nadto pięknie śpiewał, a znał wiele piosenek w areile.
 
@@ -84,27 +84,27 @@ Kiedy zastanawiano się, kogo obrać nowym mistrzem, a nie było nikogo, kto zgo
 
 — Skoro wiłowie zapamiętują swe pieśni, i my tak powinniśmy robić. Nie wolno spisywać słów w księgach. 
 
-I posłuchali go. Po jakimś czasie przyszedł do nich posłaniec od króla, aby odebrać Kroniki Lingvaru. 
+I posłuchali go. Po jakimś czasie przyszedł do nich posłaniec od księcia, aby odebrać Kroniki Lingvaru.
 
 — Dajcie księgi — mówi.
 
 — Nie mamy — odparli mu. 
 
-I powstał spór. W końcu król wezwał do siebie Hanta. Ten przybył do Vosdeny wraz z kilkoma towarzyszami. 
+I powstał spór. W końcu książę wezwał do siebie Hanta. Ten przybył do Vosdeny wraz z kilkoma towarzyszami.
 
-— Pozwolono wam zamieszkać w Moldvarze, byście spisywali wiedzę — rzekł do nich król. — Dlaczego tego nie robicie? Czyżby zabrakło wam kory z drzew lub tuszu do pisania?
+— Pozwolono wam zamieszkać w Moldvarze, byście spisywali wiedzę — rzekł do nich książę. — Dlaczego tego nie robicie? Czyżby zabrakło wam kory z drzew lub tuszu do pisania?
 
 — Nie, panie, lecz uznaliśmy, że zgodnie ze zwyczajem tych, którzy podzielili się z nami wiedzą, powinniśmy zapamiętywać wszystko — odparł na to Hant.
 
-Król zaśmiał się na te słowa.
+Władca zaśmiał się na te słowa.
 
 — Pamięć ludzka jest bardzo zawodna — powiedział. — Dlatego trzeba wszystko zapisywać. Lecz jeśli chcecie dotrzymywać wierności waszym mistrzom, nie bronię wam. Ludzką wiedzę jednak spisujcie dla mnie.
 
-I tak zrobiono. Potem król jął wypytywać, czym jest owa wiedza wiłów, o której mówiono. Kiedy mu powiedziano, rzekł:
+I tak zrobiono. Potem książę jął wypytywać, czym jest owa wiedza wiłów, o której mówiono. Kiedy mu powiedziano, rzekł:
 
 — Na nic zda się taka wiedza. To tylko bajki, którymi niańki zajmują dzieci. Nic dziwnego, że mało kto chce was słuchać.
 
-Chcąc udowodnić mu, że się myli, Hant zaproponował królowi, że uwolni go od smoka, który od niedawna pustoszył wybrzeże Dalmunu. Władca zgodził się na to, a nawet dał mu łódź i prowiant na drogę.
+Chcąc udowodnić mu, że się myli, Hant zaproponował księciu, że uwolni go od smoka, który od niedawna pustoszył wybrzeże Dalmunu. Władca zgodził się na to, a nawet dał mu łódź i prowiant na drogę.
 
 Wziął zatem Hant ze sobą swoich ludzi i z pierwszym odpływem, przez cieśninę[^6] udał się na wschód.
 
@@ -169,7 +169,7 @@ Takie słowa wyrzekł, a prosił, by przyniesiono włócznię i przebito jego g
 Potem, ku zdziwieniu ludu, powiódł go przez plac, aż za bramy miasta. Vesurrod szedł potulny jak owca, pozwalając się prowadzić wszędzie, gdzie zechciał Hant. Ten wyprowadził go daleko za osady ludzkie i nieuczęszczanymi szlakami - aż w końcu dotarli z powrotem do Moldvaru.
 
 ## 8. Koniec historii Vesurroda
-Król, dowiedziawszy się o tych wydarzeniach, posłał ludzi, by ubili smoka. Hant wszakże nie wpuścił ich na teren biblioteki.
+Książę, dowiedziawszy się o tych wydarzeniach, posłał ludzi, by ubili smoka. Hant wszakże nie wpuścił ich na teren biblioteki.
 
 — Przyjdźcie za pięć lat — rzekł do nich. — Lub za dwanaście.
 
@@ -180,7 +180,7 @@ Słyszałem jednak też głosy, że smokiem był do końca życia i w końcu zde
 Hant zmarł i pochowano go z innymi. Po nim nastał drugi Narko, który przyjął to imię na cześć wcześniejszego mistrza. Zasadził on wirydarz, który rośnie do dziś.
 
 ## 9. Opowieść o zemście Berglara i koniec tekstu
-Brat Vesurroda nie przebaczył mu, lecz był jednym z tych, którzy namawiali króla, aby zabić smoka, gdy ten trafił do Moldvaru. On również usłuchał decyzji władcy, lecz gdy minął czas i ten zmarł, Berglar - bo tak było mu na imię - wziął ludzi i poszedł do czerńców.
+Brat Vesurroda nie przebaczył mu, lecz był jednym z tych, którzy namawiali księcia, aby zabić smoka, gdy ten trafił do Moldvaru. On również usłuchał decyzji władcy, lecz gdy minął czas i ten zmarł, Berglar - bo tak było mu na imię - wziął ludzi i poszedł do czerńców.
 
 A był z nim również Kimen, który później przystał do czerńców i brał udział w zakładaniu biblioteki w Vosdenie.
 
@@ -204,7 +204,7 @@ Wziął więc Berglar ludzi i nocą podeszli pod dwór, gdzie...
 ## Przypisy
 1. Dąbrowa. Norycka nazwa pochodzi od ar. Tōmgrava, dosł. "Dębowe Zbocze".
 2. dosł. Grobowiec Wiłów. Miejsce bliżej nieznane. Być może chodziło o grób króla Kalvedila.
-3. Zapewne anachronizm, u początków bowiem Lingvaru, a na ten okres datuje się powstanie pustelni, nie było jeszcze wojen z Andomirem.
+3. Zapewne anachronizm. Powstanie Moldvaru datuje się na około 100 - 150 lat przed najazdem Evarituna.
 4. Agint - imię nieznane, niezgodne z nazewnictwem szlacheckim Lingvaru.
 5. Vesurrod oznacza dosł. "Zrodzony z jaszczurki".
 6. Chodzi o cieśninę Ansalgis oddzielającą wyspę Lingvar od Norycji.
